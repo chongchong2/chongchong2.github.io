@@ -1,0 +1,3 @@
+{"applinks":{"details":[{"appIDs":["EWD6E6XFB8.com.johnlee.find.my.people"],"components":[
+{"/":"/findmy/i/","?":{"qr":"1"},"exclude":true,"comment":"QR codes open the page"},
+{"/":"/findmy/i/","#":"?*","comment":"Invitation links open the app"}]}]}}
